@@ -4,7 +4,7 @@
 
 Paddock20 builds an AI receptionist and AI voice agent for the calls your team cannot take. It picks up, finds out what the caller needs, offers a time on the calendar and logs the call.
 
-<p align="center"><img src="assets/badges/voice-ai.svg" alt="Voice AI" height="28"> <img src="assets/badges/call-log.svg" alt="Call log" height="28"> <img src="assets/badges/calendar-booking.svg" alt="Calendar booking" height="28"> <img src="assets/badges/crm-or-webhook.svg" alt="CRM or webhook" height="28"> <img src="assets/badges/live-transfer.svg" alt="Live transfer" height="28"></p>
+<p align="center"><img src="assets/badges/voice-ai.svg" alt="Voice AI" height="32"> <img src="assets/badges/call-log.svg" alt="Call log" height="32"> <img src="assets/badges/calendar-booking.svg" alt="Calendar booking" height="32"> <img src="assets/badges/crm-or-webhook.svg" alt="CRM or webhook" height="32"> <img src="assets/badges/live-transfer.svg" alt="Live transfer" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
@@ -57,17 +57,21 @@ Paddock20 builds an AI receptionist and AI voice agent for the calls your team c
 
 <h3><img src="assets/head-screens.png" alt="Screens" width="100%"></h3>
 
-<p align="center"><img src="assets/screen-1.png" alt="Three ways a call ends. A time on the calendar, a callback promised, or a warm human hand-off. The six calls it handles on a phone." width="100%"></p>
+<p align="center"><img src="assets/screen-1.png" alt="Meet Lara. Lara is the AI receptionist that runs the Paddock20 inbound line, shown on her own page." width="100%"></p>
 
-<p align="center"><img src="assets/screen-2.png" alt="One lap, nine stages. The flow behind each call, from the welcome to the ending, with no branch that ends without a next step." width="100%"></p>
+<p align="center"><img src="assets/screen-2.png" alt="Three ways a call ends. A time on the calendar, a callback promised, or a warm human hand-off. The six calls it handles on a phone." width="100%"></p>
 
-<p align="center"><img src="assets/screen-3.png" alt="Setup and tuning. What setup covers, in four steps, and what the care plan does after launch." width="100%"></p>
+<p align="center"><img src="assets/screen-3.png" alt="One lap, nine stages. The flow behind each call, from the welcome to the ending, with no branch that ends without a next step." width="100%"></p>
+
+<p align="center"><img src="assets/screen-4.png" alt="Setup and tuning. What setup covers, in four steps, and what the care plan does after launch." width="100%"></p>
 
 <h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
 
 **Built with:** `Voice AI` · `Natural speech` · `Call flow` · `Live calendar` · `Call log with transcript` · `CRM or webhook connection` · `Live transfer` · `Text-message follow-up`
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Voice AI, Natural speech, Call flow, Live calendar, Call log with transcript, CRM or webhook connection, Live transfer, Text-message follow-up" width="100%"></p>
+
+Lara is an AI voice agent. The portrait of Lara is an AI-generated image.
 
 Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
 
