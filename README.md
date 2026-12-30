@@ -73,7 +73,7 @@ Paddock20 builds an AI receptionist and AI voice agent for the calls your team c
 
 Lara is an AI voice agent. The portrait of Lara is an AI-generated image.
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
